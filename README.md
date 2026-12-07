@@ -1,19 +1,6 @@
-# zh → en Translation Review Guide
+# 技术文档审阅指南
 
-A reusable review workflow for translating Chinese technical documentation into English.
+按审阅任务选择一份指南：
 
-## Usage
-
-1. Copy [`zh-en-review-workflow.md`](./zh-en-review-workflow.md) into your documentation repo (e.g. `.github/`) or reference it directly from here.
-2. Fill in the **Repo-specific configuration** section at the bottom of the file with your project's directory layout and glossary.
-3. Follow the review steps for each document.
-
-## What the guide covers
-
-- 12 review requirements covering completeness, precision, natural English, terminology, source correspondence, evidence matching, and executable examples.
-- 5 ordered review steps from first read-through to final reporting.
-- A template slot for per-repo configuration (paths, glossary, validation commands).
-
-## Contributing
-
-Improvements to the generic principles (requirements 1–12 and the steps) are welcome. Keep repo-specific details out of this shared guide.
+- [审阅中文文档](./zh-review-workflow.md)：检查中文是否易读、步骤能否照做、技术细节是否准确。不需要英文译文。
+- [核对中译英译文](./zh-en-review-workflow.md)：对照中文原文，检查英文是否完整、准确、自然。
