@@ -8,7 +8,7 @@ First establish the review scope: identify the English passage and its Chinese s
 
 Can you tell what the component does or what you need to do next? Mark the first phrase that makes you read backwards. If two components could be “it”, repeat the name. If a string of nouns hides an action, look for who does what before rewriting it.
 
-Note what you had to look for: the actor, a condition, the purpose or mechanism of an action, the result, or the order of two steps. Each sentence should give the reader a reason for why it follows the previous sentence and prepares for the next. Use that note to guide the edit. Sentence length is not the target; split a sentence only if the relationship becomes easier to follow. Do not add transition words mechanically.
+Note what you had to look for: the actor, a condition, the purpose or mechanism of an action, the result, or the order of two steps. In connected prose, each sentence should give the reader a reason for why it follows the previous sentence and prepares for the next. Parallel list items do not need to lead into one another, but they should share the same logical level and have a clear lead-in. Use these observations to guide the edit. Sentence length is not the target; split a sentence only if the relationship becomes easier to follow. Do not add transition words mechanically.
 
 Read whole paragraphs too, not just single sentences. The sentences may each be correct but still feel detached: one fact, then another, with no sign of why they belong together. Identify the paragraph's spine—what it explains, what follows from what—and make that relationship visible through ordering or a connective. Do not invent a causal link the source does not support; if the Chinese itself is disjointed, flag it for the author.
 
@@ -16,12 +16,13 @@ Read whole paragraphs too, not just single sentences. The sentences may each be 
 
 Do not review sentences in isolation. Read each paragraph as a complete explanation and check whether its ideas develop in a clear order.
 
-- **Sentence-to-sentence logic:** Check whether each sentence naturally follows from the previous one and advances the explanation. Make relevant cause, purpose, mechanism, condition, or result visible. The goal is not to add a transition word to every sentence; if the relationship is unclear, reorder or flag the gap instead.
+- **Choose the format:** Use numbered steps for sequential operations and dependencies, bullets for parallel facts at the same level, tables for direct comparisons, and connected prose for cause, purpose, mechanism, and result. Do not force parallel information into continuous prose or present sequential information as an unordered list.
+- **Sentence-to-sentence logic:** In connected prose, check whether each sentence naturally follows from the previous one and advances the explanation. Make relevant cause, purpose, mechanism, condition, or result visible. The goal is not to add a transition word to every sentence; if the relationship is unclear, reorder or flag the gap instead.
 - **Identify the main point:** Can you summarize what the paragraph explains? Does each sentence contribute to that point?
-- **Check sentence roles:** Identify whether each sentence gives context, explains a mechanism, states a condition or result, or adds an example. Avoid stacking related facts without showing how they fit together.
+- **Check sentence roles:** Identify whether each sentence gives context, explains a mechanism, states a condition or result, or adds an example. For lists, check whether the items are parallel and belong at the same information level. Avoid stacking related facts without showing how they fit together.
 - **Check the progression:** Choose an order that helps the reader build understanding. For example, introduce components, explain how they work together, then describe the resulting capability. Check that each paragraph also connects naturally to the previous one.
 - **Make supported relationships clear:** Express necessary causal, conditional, sequential, contrastive, or explanatory relationships, but do not add transition words mechanically or imply a relationship the source does not establish.
-- **Restructure before polishing:** Split or reorganize when multiple ideas compete for attention. Do not shorten sentences simply to meet a length target. Check coherence at three levels: sentence clarity, paragraph development, and section/document progression.
+- **Restructure before polishing:** Split or reorganize when multiple ideas compete for attention, and change the format when it hides the relationship between facts. Do not shorten sentences simply to meet a length target. Check coherence at three levels: sentence clarity, paragraph development, and section/document progression.
 
 ## 2. Compare each passage with the Chinese
 
