@@ -8,7 +8,7 @@ First establish the review scope: identify the English passage and its Chinese s
 
 Can you tell what the component does or what you need to do next? Mark the first phrase that makes you read backwards. If two components could be “it”, repeat the name. If a string of nouns hides an action, look for who does what before rewriting it.
 
-Note what you had to look for: the actor, a condition, or the order of two steps. Use that note to guide the edit. Sentence length is not the target; split a sentence only if the relationship becomes easier to follow.
+Note what you had to look for: the actor, a condition, the purpose or mechanism of an action, the result, or the order of two steps. Each sentence should give the reader a reason for why it follows the previous sentence and prepares for the next. Use that note to guide the edit. Sentence length is not the target; split a sentence only if the relationship becomes easier to follow. Do not add transition words mechanically.
 
 Read whole paragraphs too, not just single sentences. The sentences may each be correct but still feel detached: one fact, then another, with no sign of why they belong together. Identify the paragraph's spine—what it explains, what follows from what—and make that relationship visible through ordering or a connective. Do not invent a causal link the source does not support; if the Chinese itself is disjointed, flag it for the author.
 
@@ -16,6 +16,7 @@ Read whole paragraphs too, not just single sentences. The sentences may each be 
 
 Do not review sentences in isolation. Read each paragraph as a complete explanation and check whether its ideas develop in a clear order.
 
+- **Sentence-to-sentence logic:** Check whether each sentence naturally follows from the previous one and advances the explanation. Make relevant cause, purpose, mechanism, condition, or result visible. The goal is not to add a transition word to every sentence; if the relationship is unclear, reorder or flag the gap instead.
 - **Identify the main point:** Can you summarize what the paragraph explains? Does each sentence contribute to that point?
 - **Check sentence roles:** Identify whether each sentence gives context, explains a mechanism, states a condition or result, or adds an example. Avoid stacking related facts without showing how they fit together.
 - **Check the progression:** Choose an order that helps the reader build understanding. For example, introduce components, explain how they work together, then describe the resulting capability. Check that each paragraph also connects naturally to the previous one.
